@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+dataset/X_train.npy
+dataset/X_val.npy
+dataset/y_train.npy
+dataset/y_val.npy
+
+models/lstm_model.keras
